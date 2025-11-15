@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Travel Assistant",
+  "description": "A multimodal travel assistant where users can ask questions, upload images for landmark recognition, get travel recommendations, and receive captions for their photos.",
+  "requestFramePermissions": []
+}
